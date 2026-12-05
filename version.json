@@ -1,6 +1,7 @@
 {
-    "version":  "3.3.1.2",
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.2/AlMoutmad_Update.zip",
-    "sizeBytes":  65046954,
-    "notes":  "دعم الربط الأونلاين التلقائي، شريط تحميل الأداة، رابط QR ثابت للمنيو، ورفع صور الأصناف من الموبايل."
+    "version":  "3.3.1.4",
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.4/AlMoutmad_Update.zip",
+    "sizeBytes":  65046971,
+    "sha256":  "01a3fcd18927f8352792716f0fb0f7e57c65cd089c245d3b125eb4b6c3ffaf79",
+    "notes":  "دعم الربط الأونلاين التلقائي، الإصلاح الذاتي للبيئة والاتصال، رابط QR ثابت للمنيو، وتحسينات عامة."
 }
