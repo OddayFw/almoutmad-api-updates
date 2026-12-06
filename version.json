@@ -1,10 +1,12 @@
 {
-    "version":  "3.3.1.7",
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.7/AlMoutmad_Update.zip",
-    "sizeBytes":  65054979,
-    "sha256":  "9535502616213e207516781fd3b1269d5dc9932cc9f2c1a1044fc2264dfd2271",
-    "notes":  "تحديث التحميل والتثبيت المباشر داخل التطبيق، تحسينات الأونلاين، والإصلاح الذاتي للسيرفر.",
-    "apkVersion":  "3.3.1.7",
-    "apkUrl":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.7/AlMoutmad_ERP.apk",
+    "version":  "3.3.1.9",
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.9/AlMoutmad_Update.zip",
+    "sizeBytes":  65054977,
+    "sha256":  "da5064519ba3622d9af492c852f94cc5c2d09e4482adfc70d7883ed48ed78bfe",
+    "notes":  "تحديث التحميل والتثبيت المباشر داخل التطبيق مع حماية SHA-256، تحسينات الأونلاين، والإصلاح الذاتي للسيرفر.",
+    "apkVersion":  "3.3.1.9",
+    "apkUrl":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.9/AlMoutmad_ERP.apk",
+    "apkSizeBytes":  29951869,
+    "apkSha256":  "81f6bb7183459f7b4277ffe0761d1627f40e14e9a73e2ab525d322acf3ca8508",
     "apkMandatory":  false
 }
