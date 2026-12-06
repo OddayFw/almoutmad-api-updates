@@ -1,10 +1,10 @@
 {
-    "version":  "3.3.1.5",
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.5/AlMoutmad_Update.zip",
-    "sizeBytes":  65047320,
-    "sha256":  "aabf6a8c93f92b99ed32e4b68f3be3f753993d8e10056cef73a84b3a8f76ee79",
+    "version":  "3.3.1.6",
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https://github.com/OddayFw/almoutmad-api-updates/releases/download/v3.3.1.6/AlMoutmad_Update.zip",
+    "sizeBytes":  65051013,
+    "sha256":  "63dfab972804b1a14aae031833ca6efb56a782dd620dc2aa6e882435f865832b",
     "notes":  "تحديث إشعارات التحديث التلقائي للتطبيق، تحسينات الأونلاين، والإصلاح الذاتي للسيرفر.",
-    "apkVersion":  "3.3.1.5",
+    "apkVersion":  "3.3.1.6",
     "apkUrl":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/app",
     "apkMandatory":  false
 }
