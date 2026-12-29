@@ -1,12 +1,12 @@
 {
-    "version":  "3.3.2.992",
-    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https%3A%2F%2Fgithub.com%2FOddayFw%2Falmoutmad-api-updates%2Freleases%2Fdownload%2Fv3.3.2.992%2FAlMoutmad_Update.zip",
-    "sizeBytes":  76852103,
-    "sha256":  "55591c07cb418b9801e44aa369f8e1699b87d678cc32f3a2729b06374276d262",
+    "version":  "3.3.2.993",
+    "url":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https%3A%2F%2Fgithub.com%2FOddayFw%2Falmoutmad-api-updates%2Freleases%2Fdownload%2Fv3.3.2.993%2FAlMoutmad_Update.zip",
+    "sizeBytes":  76854065,
+    "sha256":  "7edda33398c6972d37fc48c6a28e7b98d9353483bb97b071876412fff7717cc2",
     "notes":  "تحديث المعتمد الجيل الجديد: واجهات Neo-Glass، طابور طلبات مقاوم لانقطاع الشبكة، KDS 2.0، قفل كشك المنيو، وتحسينات الأونلاين والباقات المرنة.",
-    "apkVersion":  "3.3.2.992",
-    "apkUrl":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https%3A%2F%2Fgithub.com%2FOddayFw%2Falmoutmad-api-updates%2Freleases%2Fdownload%2Fv3.3.2.992%2FAlMoutmad_ERP.apk",
-    "apkSizeBytes":  35297914,
-    "apkSha256":  "db53d1caea4405b2c60f491a8f19643c14c3f72679b9612d08e4adf292885bd7",
+    "apkVersion":  "3.3.2.993",
+    "apkUrl":  "https://almoutmad-license-server.almoutmad-erp-odday-fw.workers.dev/api/updates/download?u=https%3A%2F%2Fgithub.com%2FOddayFw%2Falmoutmad-api-updates%2Freleases%2Fdownload%2Fv3.3.2.993%2FAlMoutmad_ERP.apk",
+    "apkSizeBytes":  35297916,
+    "apkSha256":  "2eeb03bae7c103a526889a8aef19f3aebe0e497e6f0dd28fcf0807313f2b83a7",
     "apkMandatory":  true
 }
